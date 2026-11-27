@@ -16,6 +16,11 @@ class HomePage extends ConsumerWidget {
         title: const Text('Campus Notify'),
         actions: [
           IconButton(
+            onPressed: () => context.push('/chat'),
+            icon: const Icon(Icons.chat_bubble_outline),
+            tooltip: 'Asisten AI',
+          ),
+          IconButton(
             onPressed: () => ref.read(authStateProvider.notifier).logout(),
             icon: const Icon(Icons.logout),
             tooltip: 'Keluar',
@@ -33,8 +38,10 @@ class HomePage extends ConsumerWidget {
             ),
           ),
           const SizedBox(height: 18),
-          Text('Pengumuman terbaru',
-              style: Theme.of(context).textTheme.titleLarge),
+          Text(
+            'Pengumuman terbaru',
+            style: Theme.of(context).textTheme.titleLarge,
+          ),
           const SizedBox(height: 12),
           announcementsAsync.when(
             loading: () => const Padding(
@@ -79,7 +86,8 @@ class HomePage extends ConsumerWidget {
             child: const Padding(
               padding: EdgeInsets.all(16),
               child: Text(
-                  'FCM siap dikonfigurasi. Tambahkan google-services.json untuk mengaktifkan notifikasi Firebase nyata.'),
+                'FCM siap dikonfigurasi. Tambahkan google-services.json untuk mengaktifkan notifikasi Firebase nyata.',
+              ),
             ),
           ),
         ],

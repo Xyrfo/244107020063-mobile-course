@@ -14,3 +14,7 @@ class AnnouncementFailure extends Failure {
 class StorageFailure extends Failure {
   const StorageFailure(super.message);
 }
+
+class AiFailure extends Failure {
+  const AiFailure(super.message);
+}
