@@ -24,8 +24,8 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 05 | Local Storage & Offline-First | Selesai | [`05-...`](./05-week-5-local-storage-offline-first/) |
 | 06 | Authentication, Security & FCM | Selesai | [`06-...`](./06-week-6-authentication-security-fcm/) |
 | 07 | Clean Architecture | Selesai | [`07-...`](./07-week-7-clean-architecture/) |
-| 08 | Mid Project Review & Code Review | Belum mulai | [`08-...`](./08-week-8-mid-project-review/) |
-| 09 | AI-assisted Development / Vibe Coding | Belum mulai | [`09-...`](./09-week-9-ai-assisted-development/) |
+| 08 | Mid Project Review & Code Review | Selesai | [`08-...`](./08-week-8-mid-project-review/) |
+| 09 | AI-assisted Development / Vibe Coding | Selesai | [`09-...`](./09-week-9-ai-assisted-development/) |
 | 10 | AI Feature Integration | Belum mulai | [`10-...`](./10-week-10-ai-feature-integration/) |
 | 11 | Performance Optimization | Belum mulai | [`11-...`](./11-week-11-performance-optimization/) |
 | 12 | Testing & Quality Assurance | Belum mulai | [`12-...`](./12-week-12-testing-quality-assurance/) |
@@ -96,6 +96,21 @@ Detail: [`06-.../README.md`](./06-week-6-authentication-security-fcm/README.md)
 - `flutter analyze` bersih dan 7 test lulus.
 
 Detail: [`07-.../README.md`](./07-week-7-clean-architecture/README.md)
+
+### Minggu 8 — Mid Project Review & Code Review
+
+- Audit commit dan checklist review Week 5–7: 16/17, 13/16, dan 19/20 item lulus.
+- Verifikasi 5 saran AI: 3 diterima, 2 ditolak disertai alasan teknis.
+
+Detail: [`08-.../README.md`](./08-week-8-mid-project-review/README.md)
+
+### Minggu 9 — AI-Assisted Development / Vibe Coding
+
+- Fitur kecil: pencarian judul catatan + empty state pada `week5_offline_notes`.
+- Filter murni di `lib/domain/filter_notes.dart`; UI terpisah dari SQLite.
+- Bukti: `flutter analyze` bersih, 10 test lulus, 3 screenshot, dan `docs/ai-log.md`.
+
+Detail: [`09-.../README.md`](./09-week-9-ai-assisted-development/README.md)
 
 ## Cara Menjalankan
 
