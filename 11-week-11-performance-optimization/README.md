@@ -68,6 +68,20 @@ Bukti: [`screenshots/02-ui-after.png`](screenshots/02-ui-after.png) dan
 sebelum/sesudah navigasi tidak dapat diambil karena tidak ada perangkat/emulator,
 jadi tidak ada klaim "tidak ada leak" berdasarkan angka memori.
 
+## Bukti visual
+
+**Screenshot 1 — UI daftar pengumuman sebelum optimasi (eager `Column` + `for`)**
+
+![Screenshot 1: UI sebelum optimasi](screenshots/01-ui-before.png)
+
+**Screenshot 2 — UI daftar pengumuman sesudah optimasi (`SliverList.builder`)**
+
+![Screenshot 2: UI sesudah optimasi](screenshots/02-ui-after.png)
+
+**Screenshot 3 — Chat sesudah `select` + `ValueListenableBuilder`**
+
+![Screenshot 3: Chat sesudah optimasi](screenshots/03-chat-after.png)
+
 ## Keterbatasan
 
 Tidak ada screenshot Flame Chart `before-profile.png`/`after-profile.png` dan tidak
