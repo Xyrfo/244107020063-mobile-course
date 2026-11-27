@@ -45,19 +45,23 @@ class _LoginPageState extends ConsumerState<LoginPage> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Icon(Icons.campaign_rounded,
-                    size: 72, color: Theme.of(context).colorScheme.primary),
+                Icon(
+                  Icons.campaign_rounded,
+                  size: 72,
+                  color: Theme.of(context).colorScheme.primary,
+                ),
                 const SizedBox(height: 16),
-                Text('Campus Notify',
-                    textAlign: TextAlign.center,
-                    style: Theme.of(context)
-                        .textTheme
-                        .headlineMedium
-                        ?.copyWith(fontWeight: FontWeight.bold)),
+                Text(
+                  'Campus Notify',
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.headlineMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
+                ),
                 const SizedBox(height: 8),
                 const Text(
-                    'Login untuk menerima pengumuman kampus secara aman.',
-                    textAlign: TextAlign.center),
+                  'Login untuk menerima pengumuman kampus secara aman.',
+                  textAlign: TextAlign.center,
+                ),
                 const SizedBox(height: 36),
                 TextField(
                   controller: _email,
@@ -79,7 +83,8 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                     suffixIcon: IconButton(
                       onPressed: () => setState(() => _obscure = !_obscure),
                       icon: Icon(
-                          _obscure ? Icons.visibility : Icons.visibility_off),
+                        _obscure ? Icons.visibility : Icons.visibility_off,
+                      ),
                     ),
                   ),
                 ),
@@ -90,15 +95,17 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                       ? const SizedBox(
                           width: 18,
                           height: 18,
-                          child: CircularProgressIndicator(strokeWidth: 2))
+                          child: CircularProgressIndicator(strokeWidth: 2),
+                        )
                       : const Icon(Icons.login),
                   label: Text(loading ? 'Memproses...' : 'Masuk'),
                 ),
                 const SizedBox(height: 14),
                 const Text(
-                    'Demo: email harus valid dan password minimal 6 karakter.',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 12)),
+                  'Demo: email harus valid dan password minimal 6 karakter.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 12),
+                ),
               ],
             ),
           ),

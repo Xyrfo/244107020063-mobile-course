@@ -36,7 +36,9 @@ class AuthRepositoryImpl implements AuthRepository {
   }
 
   @override
-  Future<({String? access, Failure? failure})> refresh(String refreshToken) async {
+  Future<({String? access, Failure? failure})> refresh(
+    String refreshToken,
+  ) async {
     try {
       await Future<void>.delayed(const Duration(milliseconds: 300));
       if (refreshToken.isEmpty) {

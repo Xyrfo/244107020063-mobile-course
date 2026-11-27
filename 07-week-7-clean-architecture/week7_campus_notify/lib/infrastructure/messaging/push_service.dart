@@ -15,16 +15,18 @@ Future<void> firebaseMessagingBackgroundHandler(RemoteMessage message) async {
 }
 
 class PushService {
-  PushService(
-      {FirebaseMessaging? messaging,
-      FlutterLocalNotificationsPlugin? local})
-      : _messaging = messaging ?? FirebaseMessaging.instance,
-        _local = local ?? localNotifications;
+  PushService({
+    FirebaseMessaging? messaging,
+    FlutterLocalNotificationsPlugin? local,
+  }) : _messaging = messaging ?? FirebaseMessaging.instance,
+       _local = local ?? localNotifications;
 
   final FirebaseMessaging _messaging;
   final FlutterLocalNotificationsPlugin _local;
 
-  Future<void> initialize({required void Function(String route) onRoute}) async {
+  Future<void> initialize({
+    required void Function(String route) onRoute,
+  }) async {
     FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
     await _initializeLocal(onRoute);
     await requestPermission();
@@ -32,8 +34,11 @@ class PushService {
   }
 
   Future<AuthorizationStatus> requestPermission() async {
-    final settings =
-        await _messaging.requestPermission(alert: true, badge: true, sound: true);
+    final settings = await _messaging.requestPermission(
+      alert: true,
+      badge: true,
+      sound: true,
+    );
     return settings.authorizationStatus;
   }
 

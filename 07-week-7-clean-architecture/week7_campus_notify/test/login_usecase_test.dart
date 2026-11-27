@@ -27,7 +27,9 @@ class FakeAuthRepository implements AuthRepository {
   }
 
   @override
-  Future<({String? access, Failure? failure})> refresh(String refreshToken) async {
+  Future<({String? access, Failure? failure})> refresh(
+    String refreshToken,
+  ) async {
     return (access: 'renewed', failure: null);
   }
 
@@ -44,10 +46,8 @@ class FakeAuthRepository implements AuthRepository {
 void main() {
   test('Login meneruskan session saat berhasil', () async {
     final repo = FakeAuthRepository();
-    final result = await Login(repo).call(
-      email: 'mahasiswa@polinema.ac.id',
-      password: 'password',
-    );
+    final result = await Login(repo)
+        .call(email: 'mahasiswa@polinema.ac.id', password: 'password');
     expect(result.failure, isNull);
     expect(result.session, isNotNull);
     expect(result.session!.access, 'access');

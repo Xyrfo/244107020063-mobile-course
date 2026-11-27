@@ -18,7 +18,8 @@ Dio buildApiClient(TokenStore store, AuthRepository auth) {
       },
       onError: (error, handler) async {
         final refreshToken = await store.readRefresh();
-        final alreadyRetried = error.requestOptions.extra['authRetried'] == true;
+        final alreadyRetried =
+            error.requestOptions.extra['authRetried'] == true;
         if (error.response?.statusCode != 401 ||
             refreshToken == null ||
             alreadyRetried ||

@@ -26,8 +26,10 @@ final announcementsProvider = FutureProvider<List<Announcement>>((ref) async {
   return result.announcements;
 });
 
-final announcementDetailProvider =
-    FutureProvider.family<Announcement, String>((ref, id) async {
+final announcementDetailProvider = FutureProvider.family<Announcement, String>((
+  ref,
+  id,
+) async {
   final result = await ref.watch(getAnnouncementProvider).call(id);
   if (result.failure != null) throw Exception(result.failure!.message);
   return result.announcement!;

@@ -9,11 +9,7 @@ class AnnouncementModel extends Announcement {
     required super.body,
   });
 
-  Map<String, dynamic> toJson() => {
-        'id': id,
-        'title': title,
-        'body': body,
-      };
+  Map<String, dynamic> toJson() => {'id': id, 'title': title, 'body': body};
 
   factory AnnouncementModel.fromJson(Map<String, dynamic> json) {
     return AnnouncementModel(

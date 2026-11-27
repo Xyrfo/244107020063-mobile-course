@@ -24,7 +24,7 @@ class AnnouncementRepositoryImpl implements AnnouncementRepository {
 
   @override
   Future<({List<Announcement> announcements, Failure? failure})>
-      fetchAnnouncements() async {
+  fetchAnnouncements() async {
     try {
       await Future<void>.delayed(const Duration(milliseconds: 400));
       final announcements = _mockPayload
@@ -52,7 +52,9 @@ class AnnouncementRepositoryImpl implements AnnouncementRepository {
       if (match.isEmpty) {
         return (
           announcement: null,
-          failure: const AnnouncementFailure('Pengumuman tidak ditemukan (404).'),
+          failure: const AnnouncementFailure(
+            'Pengumuman tidak ditemukan (404).',
+          ),
         );
       }
       return (

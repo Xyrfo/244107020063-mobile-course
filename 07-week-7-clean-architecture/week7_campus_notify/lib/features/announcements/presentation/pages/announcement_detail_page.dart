@@ -37,14 +37,20 @@ class AnnouncementDetailPage extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Pengumuman kampus',
-                  style: Theme.of(context).textTheme.labelLarge),
+              Text(
+                'Pengumuman kampus',
+                style: Theme.of(context).textTheme.labelLarge,
+              ),
               const SizedBox(height: 12),
-              Text(announcement.title,
-                  style: Theme.of(context).textTheme.headlineSmall),
+              Text(
+                announcement.title,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
               const SizedBox(height: 20),
-              Text(announcement.body,
-                  style: Theme.of(context).textTheme.bodyLarge),
+              Text(
+                announcement.body,
+                style: Theme.of(context).textTheme.bodyLarge,
+              ),
               const SizedBox(height: 24),
               const Chip(
                 avatar: Icon(Icons.verified_outlined, size: 18),
