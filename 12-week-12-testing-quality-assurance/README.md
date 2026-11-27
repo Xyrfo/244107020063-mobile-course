@@ -54,10 +54,10 @@ Screenshot diambil dari demo web dengan repository palsu, bukan dari perangkat.
 
 ### Langkah 5 — Uji alur utama
 
-File `integration_test/app_test.dart` berisi alur: **login → Home → tombol Asisten AI → Chat**.
+File `test/integration_test/app_test.dart` berisi alur: **login → Home → tombol Asisten AI → Chat**.
 
 ```bash
-flutter test integration_test/app_test.dart -d <device_id>
+flutter test test/integration_test/app_test.dart -d <device_id>
 ```
 
 Test ini **tidak dijalankan** karena tidak ada emulator/perangkat fisik dan build
