@@ -26,7 +26,7 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 07 | Clean Architecture | Selesai | [`07-...`](./07-week-7-clean-architecture/) |
 | 08 | Mid Project Review & Code Review | Selesai | [`08-...`](./08-week-8-mid-project-review/) |
 | 09 | AI-assisted Development / Vibe Coding | Selesai | [`09-...`](./09-week-9-ai-assisted-development/) |
-| 10 | AI Feature Integration | Belum mulai | [`10-...`](./10-week-10-ai-feature-integration/) |
+| 10 | AI Feature Integration | Selesai | [`10-...`](./10-week-10-ai-feature-integration/) |
 | 11 | Performance Optimization | Belum mulai | [`11-...`](./11-week-11-performance-optimization/) |
 | 12 | Testing & Quality Assurance | Belum mulai | [`12-...`](./12-week-12-testing-quality-assurance/) |
 | 13 | CI/CD & Automation | Belum mulai | [`13-...`](./13-week-13-ci-cd-automation/) |
@@ -111,6 +111,14 @@ Detail: [`08-.../README.md`](./08-week-8-mid-project-review/README.md)
 - Bukti: `flutter analyze` bersih, 10 test lulus, 3 screenshot, dan `docs/ai-log.md`.
 
 Detail: [`09-.../README.md`](./09-week-9-ai-assisted-development/README.md)
+
+### Minggu 10 — AI Feature Integration
+
+- Chat asisten Gemini terintegrasi ke Week 7 dengan konteks pengumuman publik.
+- API key di `flutter_secure_storage`; input sensitif ditolak; ada fallback Coba lagi/Mode offline.
+- Bukti: `flutter analyze` bersih, 15 test lulus, 3 screenshot, dan `docs/ai-log.md`.
+
+Detail: [`10-.../README.md`](./10-week-10-ai-feature-integration/README.md)
 
 ## Cara Menjalankan
 
