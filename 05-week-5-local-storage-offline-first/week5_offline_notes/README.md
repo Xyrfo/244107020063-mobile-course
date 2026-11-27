@@ -5,6 +5,7 @@ Aplikasi Flutter Offline Notes dengan SharedPreferences untuk preferensi dan SQL
 ## Fitur
 
 - CRUD catatan yang tetap berjalan tanpa internet.
+- Pencarian judul catatan tanpa membedakan huruf besar/kecil, dengan empty state.
 - Penyimpanan catatan persisten menggunakan SQLite melalui `NoteRepository`.
 - Toggle tema gelap/terang menggunakan SharedPreferences.
 - Penyimpanan waktu terakhir dibuka dan mode offline paksa.
@@ -91,10 +92,19 @@ Setelah menambah plugin native seperti `sqflite` atau `shared_preferences`, laku
 
 Simpan screenshot sebelum dan sesudah sync pada folder `screenshots/`.
 
+## Pencarian judul
+
+Pencarian langsung memfilter judul catatan yang sudah dimuat. Query di-trim dan
+dibandingkan tanpa membedakan kapital; isi catatan tidak ikut dicari. Logika filter
+berada pada fungsi Dart murni di `lib/domain/filter_notes.dart`, sehingga dapat
+diuji tanpa widget atau database.
+
 ## Verifikasi
 
 - UI tidak mengakses SQLite/SharedPreferences langsung.
+- Pencarian menangani query kosong, judul yang cocok, dan hasil kosong.
 - Catatan dapat dibaca, ditambah, diedit, dan dihapus secara offline.
 - Dirty flag terlihat dan kembali 0 setelah sync sukses.
 - Test tidak memakai database sungguhan.
-- Prompt dan keputusan AI terdokumentasi di `docs/ai-verification.md`.
+- Prompt dan keputusan AI terdokumentasi di
+  [`../../09-week-9-ai-assisted-development/docs/ai-log.md`](../../09-week-9-ai-assisted-development/docs/ai-log.md).
