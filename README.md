@@ -27,9 +27,9 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 08 | Mid Project Review & Code Review | Selesai | [`08-...`](./08-week-8-mid-project-review/) |
 | 09 | AI-assisted Development / Vibe Coding | Selesai | [`09-...`](./09-week-9-ai-assisted-development/) |
 | 10 | AI Feature Integration | Selesai | [`10-...`](./10-week-10-ai-feature-integration/) |
-| 11 | Performance Optimization | Belum mulai | [`11-...`](./11-week-11-performance-optimization/) |
-| 12 | Testing & Quality Assurance | Belum mulai | [`12-...`](./12-week-12-testing-quality-assurance/) |
-| 13 | CI/CD & Automation | Belum mulai | [`13-...`](./13-week-13-ci-cd-automation/) |
+| 11 | Performance Optimization | Selesai | [`11-...`](./11-week-11-performance-optimization/) |
+| 12 | Testing & Quality Assurance | Selesai | [`12-...`](./12-week-12-testing-quality-assurance/) |
+| 13 | CI/CD & Automation | Selesai | [`13-...`](./13-week-13-ci-cd-automation/) |
 | 14 | Deployment & Monitoring | Belum mulai | [`14-...`](./14-week-14-deployment-monitoring/) |
 | 15 | Secure Mobile Development | Belum mulai | [`15-...`](./15-week-15-secure-mobile-development/) |
 | 16 | Final Project Expo | Belum mulai | [`16-...`](./16-week-16-final-project-expo/) |
@@ -119,6 +119,35 @@ Detail: [`09-.../README.md`](./09-week-9-ai-assisted-development/README.md)
 - Bukti: `flutter analyze` bersih, 15 test lulus, 3 screenshot, dan `docs/ai-log.md`.
 
 Detail: [`10-.../README.md`](./10-week-10-ai-feature-integration/README.md)
+
+### Minggu 11 — Optimasi Performa
+
+- Audit statis 5 temuan pada salinan kode Week 10 tanpa mengubah Week 5/7/9/10.
+- `CustomScrollView` + `SliverList.builder`, Riverpod `select`, `ValueListenableBuilder`,
+  `RepaintBoundary`, dan cache repository.
+- Bukti: `flutter analyze` bersih, format 0 changed, 18 test lulus, 3 screenshot.
+
+Detail: [`11-.../README.md`](./11-week-11-performance-optimization/README.md)
+
+### Minggu 12 — Testing & Quality Assurance
+
+- 16 test: unit, widget, dan integration test pada salinan Week 11; Week 5/7/9/10/11 tidak diubah.
+- Fake repository Riverpod untuk skenario sukses, empty, dan error tanpa jaringan/API key.
+- Bukti: `flutter analyze` bersih, 16/16 test lulus, coverage 49,6% (182/367), 3 screenshot.
+- Integration test tidak dijalankan karena tidak ada emulator/perangkat.
+
+Detail: [`12-.../README.md`](./12-week-12-testing-quality-assurance/README.md)
+
+### Minggu 13 — CI/CD & Automation
+
+- Workflow aktif `.github/workflows/flutter-ci.yml`: format, `analyze --fatal-infos`,
+  `test --coverage`, build APK/AAB, dan upload artefak `android-builds`.
+- Renderer GitHub menemukan dua masalah yang tidak terlihat lokal: depresasi
+  `material.dart` di Flutter 3.50 dan AGP di bawah minimum; keduanya diperbaiki.
+- Bukti: run `Flutter CI #3` sukses (4m56s), artefak 61,5 MB, 2 screenshot.
+- Tidak ada secret di repository; warning depresasi Node.js action masih tercatat.
+
+Detail: [`13-.../README.md`](./13-week-13-ci-cd-automation/README.md)
 
 ## Cara Menjalankan
 

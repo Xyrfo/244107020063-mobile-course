@@ -1,17 +1,19 @@
 # flutter_ci_demo
 
-Demo CI/CD Week 13
+Project Flutter minimal untuk membuktikan workflow CI/CD Week 13.
 
-## Getting Started
+Versi aplikasi: `1.2.0+16`. Tidak ada API key, token, atau material signing di project ini.
 
-This project is a starting point for a Flutter application.
+## Perintah lokal
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+flutter pub get
+dart format --output=none --set-exit-if-changed .
+flutter analyze --fatal-infos
+flutter test --coverage
+flutter build apk --release
+flutter build appbundle --release
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Satu widget test ada di `test/widget_test.dart`. Workflow aktif berada di root repository:
+`.github/workflows/flutter-ci.yml`.
