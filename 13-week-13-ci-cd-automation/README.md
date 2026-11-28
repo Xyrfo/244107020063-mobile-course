@@ -2,10 +2,6 @@
 
 **Nama:** Rifo Anggi Barbara Danuarta · **NIM:** 244107020063 · **Kelas:** TI-3F
 
-CI/CD diterapkan pada project demo baru di folder ini. Folder Week 5, 7, 9, 10, 11, dan 12
-tidak diubah, tidak di-format, tidak di-test, dan tidak di-commit. Satu-satunya file baru di
-luar Week 13 adalah workflow aktif di root repository: `.github/workflows/flutter-ci.yml`.
-
 ## Struktur
 
 Struktur mengikuti Week 1 §5 dan codelab Week 13:
