@@ -2,10 +2,6 @@
 
 **Nama:** Rifo Anggi Barbara Danuarta · **NIM:** 244107020063 · **Kelas:** TI-3F
 
-Pengujian ditulis **hanya di folder Week 12**. Project Week 5, 7, 9, 10, dan 11
-tidak diubah, tidak di-format, tidak di-test, dan tidak di-commit. Kode yang diuji
-adalah salinan `lib/` dari Week 11 (Campus Notify + chat AI) di folder ini.
-
 ## Praktikum — Uji Fitur Daftar Tugas
 
 ### Langkah 1 — Catat skenario
@@ -65,8 +61,7 @@ Windows memerlukan Developer Mode. Jadi tidak ada klaim bahwa integration test l
 
 ### Langkah 6 — Jalankan semua pemeriksaan
 
-Dijalankan pada project verifikasi sementara (Week 12 lib + salinan `pubspec.yaml`;
-Week 7 tidak disentuh):
+Dijalankan pada project verifikasi sementara:
 
 ```text
 flutter analyze                     -> No issues found!

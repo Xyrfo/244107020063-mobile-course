@@ -122,7 +122,7 @@ Detail: [`10-.../README.md`](./10-week-10-ai-feature-integration/README.md)
 
 ### Minggu 11 — Optimasi Performa
 
-- Audit statis 5 temuan pada salinan kode Week 10 tanpa mengubah Week 5/7/9/10.
+- Audit statis 5 temuan pada salinan kode Week 10.
 - `CustomScrollView` + `SliverList.builder`, Riverpod `select`, `ValueListenableBuilder`,
   `RepaintBoundary`, dan cache repository.
 - Bukti: `flutter analyze` bersih, format 0 changed, 18 test lulus, 3 screenshot.
@@ -131,7 +131,7 @@ Detail: [`11-.../README.md`](./11-week-11-performance-optimization/README.md)
 
 ### Minggu 12 — Testing & Quality Assurance
 
-- 16 test: unit, widget, dan integration test pada salinan Week 11; Week 5/7/9/10/11 tidak diubah.
+- 16 test: unit, widget, dan integration test pada salinan Week 11.
 - Fake repository Riverpod untuk skenario sukses, empty, dan error tanpa jaringan/API key.
 - Bukti: `flutter analyze` bersih, 16/16 test lulus, coverage 49,6% (182/367), 3 screenshot.
 - Integration test tidak dijalankan karena tidak ada emulator/perangkat.

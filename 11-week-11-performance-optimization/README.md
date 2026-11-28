@@ -2,9 +2,6 @@
 
 **Nama:** Rifo Anggi Barbara Danuarta · **NIM:** 244107020063 · **Kelas:** TI-3F
 
-Optimasi dilakukan **hanya pada salinan kode** di folder ini. Project Week 5, Week 7,
-Week 9, dan Week 10 tidak diubah, tidak di-format, tidak di-test, dan tidak di-commit.
-
 ## Dasar
 
 Salinan `lib/` diambil dari `10-week-10-ai-feature-integration/lib/` (Week 7 +
@@ -51,8 +48,7 @@ Tidak ada network image di project, jadi tidak ditambahkan URL buatan; contoh
 ### Langkah 4 — Verifikasi Profiling
 
 Profile ulang dengan DevTools tidak mungkin di lingkungan ini, jadi verifikasi
-memakai project sementara (salinan Week 11 + salinan `pubspec.yaml`/test; Week 7
-tidak disentuh):
+memakai project sementara:
 
 ```text
 flutter analyze                     -> No issues found!
