@@ -30,7 +30,7 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 11 | Performance Optimization | Selesai | [`11-...`](./11-week-11-performance-optimization/) |
 | 12 | Testing & Quality Assurance | Selesai | [`12-...`](./12-week-12-testing-quality-assurance/) |
 | 13 | CI/CD & Automation | Selesai | [`13-...`](./13-week-13-ci-cd-automation/) |
-| 14 | Deployment & Monitoring | Belum mulai | [`14-...`](./14-week-14-deployment-monitoring/) |
+| 14 | Deployment & Monitoring | Selesai | [`14-...`](./14-week-14-deployment-monitoring/) |
 | 15 | Secure Mobile Development | Belum mulai | [`15-...`](./15-week-15-secure-mobile-development/) |
 | 16 | Final Project Expo | Belum mulai | [`16-...`](./16-week-16-final-project-expo/) |
 
@@ -148,6 +148,19 @@ Detail: [`12-.../README.md`](./12-week-12-testing-quality-assurance/README.md)
 - Tidak ada secret di repository; warning depresasi Node.js action masih tercatat.
 
 Detail: [`13-.../README.md`](./13-week-13-ci-cd-automation/README.md)
+
+### Minggu 14 — Deployment & Monitoring
+
+- Kandidat beta `week14_beta_demo` versi `1.3.0+17`: AAB 44,5 MB dan APK 42,6 MB,
+  lolos format, analyze, dan 3 test.
+- Firebase project `week14-244107020063-4f7ff`: Crashlytics dan event Analytics
+  `beta_feedback_sent` (`screen_name=home`) terverifikasi di `logcat` dengan upload status 200.
+- APK release terdistribusi lewat Firebase App Distribution release `1.3.0 (17)` ke tester
+  terdaftar dan diuji di emulator Android 12 (API 32).
+- Keterbatasan: signing release masih debug key, AAB App Distribution butuh Play developer
+  account, dan screenshot dashboard belum dilampirkan.
+
+Detail: [`14-.../README.md`](./14-week-14-deployment-monitoring/README.md)
 
 ## Cara Menjalankan
 
