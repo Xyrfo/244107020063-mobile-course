@@ -31,7 +31,7 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 12 | Testing & Quality Assurance | Selesai | [`12-...`](./12-week-12-testing-quality-assurance/) |
 | 13 | CI/CD & Automation | Selesai | [`13-...`](./13-week-13-ci-cd-automation/) |
 | 14 | Deployment & Monitoring | Selesai | [`14-...`](./14-week-14-deployment-monitoring/) |
-| 15 | Secure Mobile Development | Belum mulai | [`15-...`](./15-week-15-secure-mobile-development/) |
+| 15 | Secure Mobile Development | Selesai | [`15-...`](./15-week-15-secure-mobile-development/) |
 | 16 | Final Project Expo | Belum mulai | [`16-...`](./16-week-16-final-project-expo/) |
 
 ## Minggu yang Sudah Selesai
@@ -161,6 +161,20 @@ Detail: [`13-.../README.md`](./13-week-13-ci-cd-automation/README.md)
   account, dan screenshot dashboard belum dilampirkan.
 
 Detail: [`14-.../README.md`](./14-week-14-deployment-monitoring/README.md)
+
+### Minggu 15 — Secure Mobile Development
+
+- Threat model 6 aset dan 10 ancaman, security review 6 temuan (`SEC-001`–`SEC-006`),
+  serta risk register pada salinan `week14_beta_demo` (`week15_secure_demo` `1.4.0+18`).
+- Hardening: redaksi error Crashlytics, `flutter_secure_storage` untuk token sesi,
+  `allowBackup=false` + `dataExtractionRules`, tolak cleartext + `networkSecurityConfig`,
+  release signing lokal non-debug key, dan build `--obfuscate --split-debug-info`.
+- Bukti: `flutter analyze` bersih, 14/14 test lulus, APK 44,3 MB / AAB 45,9 MB bertanda
+  tangan upload key demo, verifikasi manifest `aapt2` dan ciphertext `run-as`, 4 screenshot.
+- Keterbatasan: keystore demo lokal, sesi mock tanpa backend, warning DWARF, dan
+  dependensi usang dicatat sebagai sisa risiko.
+
+Detail: [`15-.../README.md`](./15-week-15-secure-mobile-development/README.md)
 
 ## Cara Menjalankan
 
