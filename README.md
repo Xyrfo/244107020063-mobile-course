@@ -32,7 +32,7 @@ Dokumentasi praktikum mingguan mata kuliah Pemrograman Mobile, Jurusan Teknologi
 | 13 | CI/CD & Automation | Selesai | [`13-...`](./13-week-13-ci-cd-automation/) |
 | 14 | Deployment & Monitoring | Selesai | [`14-...`](./14-week-14-deployment-monitoring/) |
 | 15 | Secure Mobile Development | Selesai | [`15-...`](./15-week-15-secure-mobile-development/) |
-| 16 | Final Project Expo | Belum mulai | [`16-...`](./16-week-16-final-project-expo/) |
+| 16 | Final Project Expo | Selesai | [`16-...`](./16-week-16-final-project-expo/) |
 
 ## Minggu yang Sudah Selesai
 
@@ -175,6 +175,24 @@ Detail: [`14-.../README.md`](./14-week-14-deployment-monitoring/README.md)
   dependensi usang dicatat sebagai sisa risiko.
 
 Detail: [`15-.../README.md`](./15-week-15-secure-mobile-development/README.md)
+
+### Minggu 16 — Final Project Expo
+
+- Final project individu **Campus Notify** (`campus_notify`, `com.example.campus_notify`
+  `1.1.0+2`) dari Week 7 + fitur AI Week 10: desain Material 3 terang/gelap, navigasi bawah
+  Beranda/Tersimpan/Profil, 6 pengumuman mock dengan pencarian/filter/urutan, bookmark dan
+  status baca persisten, profil dengan preferensi lokal, detail `/pengumuman/:id`, chat
+  Gemini dengan secure storage dan perlindungan input sensitif.
+- Hardening rilis mengikuti pola Week 15: backup/cleartext off, system CA, signing lokal
+  non-debug, serta build `--obfuscate --split-debug-info`; token/API key tetap di secure
+  storage, preferensi UI non-sensitif di `SharedPreferences`.
+- Bukti: `flutter analyze` bersih, 37/37 test lulus, coverage 67,1%, APK 50,8 MB / AAB
+  50,8 MB terverifikasi `apksigner`/`aapt2`, 12 screenshot, dan video demo 42,5 detik.
+- Dokumen: README, `docs/architecture.md`, `docs/testing.md`, `docs/ai-usage.md`,
+  `docs/security-and-release.md`; bukti CI/beta/keamanan Week 13–15 ditautkan dengan
+  batas lingkup yang jujur (CI Week 13 belum menguji folder Week 16).
+
+Detail: [`16-.../README.md`](./16-week-16-final-project-expo/README.md)
 
 ## Cara Menjalankan
 
